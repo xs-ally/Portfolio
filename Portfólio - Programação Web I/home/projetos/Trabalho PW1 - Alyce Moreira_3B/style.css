@@ -1,0 +1,89 @@
+/*Estilização do corpo do site*/
+#geral {
+  width: 950px;
+  margin: auto;
+  background-color: #dae4fc;
+  color: #000000;
+  border: 3px solid #1c2772;
+  border-radius: 3px;
+  font-family: Comic, sans-serif;
+  text-align: justify;
+}
+
+#cabecalho, #esquerda, #conteudo, #rodapes {
+  padding: 10px;
+}
+
+/*Estilização do cabeçalho*/
+#cabecalho {
+  background-image: url('banner.jpg');
+  background-size: 100%; 
+  border-bottom: 3px solid #1c2772;
+  color: #ffffff;
+}
+
+#cabecalho h2, #cabecalho h3{
+  background-color: #1c277294;
+  border-radius: 3px;
+  padding: 5px;
+}
+/*Estilização da coluna da esquerda*/
+#esquerda {
+  float: left;
+  width: 150px;
+  text-align: left;
+}
+
+#esquerda a:link, #esquerda a:visited{
+  text-decoration: underline;
+  color: #6573d0; 
+}
+
+#esquerda a:hover {
+  text-decoration: none;
+  color: #1c2772; 
+}
+
+#esquerda h3, #conteudo h3 { /*<-- estilização esquerda e direita*/
+  text-shadow:  1px 1px 4px #1c2772e0;
+}
+/*Estilização da coluna da direita*/
+#conteudo {
+  float: left;
+  width: 750px;
+  border-left: 3px solid #1c2772;
+  padding: 10px 10px;
+}
+
+/*Estilização da img da coluna direita*/
+#conteudo img {
+border: 3px solid #1c2772;
+border-radius: 3px;
+float: right;
+margin: 10px;
+}
+
+/*Estilização do rodapé*/
+#rodapes {
+  clear: both;
+  color: #ffffff;
+  background-color: #acbee8;
+  border-top: 3px solid #1c2772;
+}
+
+#rodapes h4 {
+background-color: #141d5a75;
+border-radius: 3px;
+padding: 2px;
+
+}
+
+#rodapes a:link, #rodapes a:visited { 
+  text-decoration: underline;
+  color: #aeb5e3; 
+}
+
+#rodapes a:hover{
+text-decoration: none;
+color: #ffffff; 
+}

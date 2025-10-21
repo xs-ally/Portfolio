@@ -1,0 +1,98 @@
+#geral {
+  width: 1200px;
+  margin: auto;
+  background-color: #e2e8f9;
+  color: #000000;
+  border: 3px solid #000000;
+  border-radius: 3px;
+  font-family: Montserrat, sans-serif;
+  text-align: justify;
+}
+
+#cabecalho, #esquerda, #conteudo, #direita, #rodapes {
+  padding: 10px;
+}
+
+#cabecalho {
+  background-size: 100%;
+  background-color: #002fafab;
+  border-bottom: 3px solid #000000;
+  text-align: center;
+  color: #ffffff;
+}
+
+#cabecalho h1{
+  text-shadow: 2px 2px 9px #000000;
+}
+
+#esquerda {
+  float: left;
+  width: 250px;
+  text-align: left;
+}
+
+#esquerda img {
+border: 3px solid #000000;
+border-radius: 3px;
+margin-top: 5px;
+margin-left: 15px;
+} 
+
+#esquerda a:link, #esquerda a:visited{
+  text-decoration: underline;
+  color: #6573d0; 
+}
+
+#esquerda a:hover {
+  text-decoration: none;
+  color: #1c2772; 
+} 
+
+#conteudo {
+  float: left;
+  width: 650px;
+  border-left: 3px solid #000000;
+  border-right: 3px solid #000000;
+}
+
+#conteudo img{
+  vertical-align: middle;
+  margin: 0;
+}
+
+#direita{
+  float: left;
+  width: 200px;
+  text-align: left;
+}
+
+#direita a:link, #direita a:visited{
+  text-decoration: underline;
+  color: #6573d0; 
+}
+
+#direita a:hover {
+  text-decoration: none;
+  color: #1c2772; 
+} 
+
+#rodapes {
+  clear: both;
+  color: #ffffff;
+  background-color: #002fafab;
+  border-top: 3px solid #000000;
+}
+
+#rodapes h4 {
+  text-shadow: 2px 2px 9px #000000;
+}
+
+#rodapes a:link, #rodapes a:visited { 
+  text-decoration: underline;
+  color: #aeb5e3; 
+}
+
+#rodapes a:hover{
+text-decoration: none;
+color: #ffffff; 
+}

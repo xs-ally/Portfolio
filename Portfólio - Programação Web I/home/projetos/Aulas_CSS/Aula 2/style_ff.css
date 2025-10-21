@@ -1,0 +1,20 @@
+h1 {
+    text-align: right;
+    background-color: #ccbb99;
+}
+
+body {
+    background-image: url(fundo_final.jpg); 
+}
+
+p {
+    color: #ccbb99;
+    text-align: justify;
+    margin-left: 5%;
+    font-weight: bold;
+}
+
+h5{
+    font-style: italic;
+    background-color: #ccbb99;
+}
